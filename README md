@@ -1,0 +1,38 @@
+
+# ProjectHub Dashboard
+
+A lightweight productivity and task management dashboard built using HTML, CSS and JavaScript.
+
+## Overview
+
+ProjectHub is a productivity tool designed to help users organise daily tasks and monitor their progress.
+
+## Features
+
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Track completed and remaining tasks
+- Save tasks using browser local storage
+- Responsive desktop and mobile layout
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Browser Local Storage
+
+## Installation
+
+1. Clone this repository.
+2. Open index.html in your browser.
+3. Start creating and managing tasks.
+
+## Project Status
+
+Early development. Future improvements may include task deadlines, project categories, dark mode and cloud synchronisation.
+
+## License
+
+MIT License.
